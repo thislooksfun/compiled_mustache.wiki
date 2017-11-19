@@ -5,45 +5,45 @@ Comparison of compiled_mustache v1.0.0-beta1 and mustache4dart v2.1.0
 
 
 ## Results  
-**Average:** 6.389x  
-**Minimum:** 2.077x  
-**Maximum:** 15.345x
+**Average:** 5.953x  
+**Minimum:** 1.603x  
+**Maximum:** 14.557x
 
 -----
 # Combined compile *and* render time
 
-### [compileAndRender](compiled_mustache.md#compileandrender) vs [render](mustache4dart.md#render)
+### [compileAndRender](compiled_mustache#compileandrender) vs [render](mustache4dart#render)
 |Name|compiled_mustache time (in μs)|mustache4dart time (in μs)|Difference factor|
 |----|-----------------------------:|-------------------------:|----------------:|
-|NoVars|`13.60081604`|`69.19457514`|`5.087x`|
-|SmallVars|`44.29580740`|`117.47430249`|`2.652x`|
-|LargeVars|`867.67895878`|`7164.28571428`|`8.256x`|
-|GiantVars|`25518.98734177`|`75629.62962962`|`2.963x`|
+|NoVars|`14.65437652`|`70.51191651`|`4.811x`|
+|SmallVars|`54.19466724`|`119.73896904`|`2.209x`|
+|LargeVars|`1113.58574610`|`7383.76383763`|`6.630x`|
+|GiantVars|`33932.20338983`|`80640.00000000`|`2.376x`|
 
-### [compileAndRenderWithPartialProvider](compiled_mustache.md#compileandrenderwithpartialprovider) vs [renderWithPartialProvider](mustache4dart.md#renderwithpartialprovider)
+### [compileAndRenderWithPartialProvider](compiled_mustache#compileandrenderwithpartialprovider) vs [renderWithPartialProvider](mustache4dart#renderwithpartialprovider)
 |Name|compiled_mustache time (in μs)|mustache4dart time (in μs)|Difference factor|
 |----|-----------------------------:|-------------------------:|----------------:|
-|NoPartials|`13.12430687`|`70.71635669`|`5.388x`|
-|SmallPartials|`66.31739505`|`137.78849466`|`2.077x`|
-|LargePartials|`978.47358121`|`7223.02158273`|`7.381x`|
-|GiantPartials|`24864.19753086`|`83080.00000000`|`3.341x`|
+|NoPartials|`13.72777815`|`69.52894142`|`5.064x`|
+|SmallPartials|`81.75277959`|`131.09596224`|`1.603x`|
+|LargePartials|`1192.60584376`|`7205.03597122`|`6.041x`|
+|GiantPartials|`26168.83116883`|`79500.00000000`|`3.037x`|
 -----
 # Compare compiled_mustache's render function vs mustache4dart's.
 compile_mustache has the option to compile and cache a template, then render it later.
 This compares that functionality vs the less cacheable render function provided by mustache4dart
 
-### [render](compiled_mustache.md#render) vs [render](mustache4dart.md#render)
+### [render](compiled_mustache#render) vs [render](mustache4dart#render)
 |Name|compiled_mustache time (in μs)|mustache4dart time (in μs)|Difference factor|
 |----|-----------------------------:|-------------------------:|----------------:|
-|NoVars|`10.55381124`|`69.19457514`|`6.556x`|
-|SmallVars|`19.65389491`|`117.47430249`|`5.977x`|
-|LargeVars|`481.11618955`|`7164.28571428`|`14.890x`|
-|GiantVars|`20632.65306122`|`75629.62962962`|`3.665x`|
+|NoVars|`10.67777154`|`70.51191651`|`6.603x`|
+|SmallVars|`20.17593414`|`119.73896904`|`5.934x`|
+|LargeVars|`507.22799898`|`7383.76383763`|`14.557x`|
+|GiantVars|`21537.63440860`|`80640.00000000`|`3.744x`|
 
-### [renderWithPartialProvider](compiled_mustache.md#renderwithpartialprovider) vs [renderWithPartialProvider](mustache4dart.md#renderwithpartialprovider)
+### [renderWithPartialProvider](compiled_mustache#renderwithpartialprovider) vs [renderWithPartialProvider](mustache4dart#renderwithpartialprovider)
 |Name|compiled_mustache time (in μs)|mustache4dart time (in μs)|Difference factor|
 |----|-----------------------------:|-------------------------:|----------------:|
-|NoPartials|`9.43841434`|`70.71635669`|`7.492x`|
-|SmallPartials|`21.12266990`|`137.78849466`|`6.523x`|
-|LargePartials|`470.69898799`|`7223.02158273`|`15.345x`|
-|GiantPartials|`17919.64285714`|`83080.00000000`|`4.636x`|
+|NoPartials|`9.08017797`|`69.52894142`|`7.657x`|
+|SmallPartials|`21.63659180`|`131.09596224`|`6.058x`|
+|LargePartials|`496.03174603`|`7205.03597122`|`14.525x`|
+|GiantPartials|`18081.08108108`|`79500.00000000`|`4.396x`|

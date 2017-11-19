@@ -7,58 +7,58 @@ Benchmarks for compiled_mustache v1.0.0-beta1
 ## compile
 |Name|Time (in μs)|
 |----|-----------:|
-|NoVars|`4.06039430`|
-|SmallVars|`26.46062658`|
-|SmallPartials|`44.12089124`|
-|LargeVars|`386.47342995`|
-|LargePartials|`492.24710804`|
-|GiantVars|`4085.71428571`|
-|GiantPartials|`5265.78947368`|
+|NoVars|`4.08376621`|
+|SmallVars|`27.45216460`|
+|SmallPartials|`44.75374253`|
+|LargeVars|`398.40637450`|
+|LargePartials|`501.25313283`|
+|GiantVars|`4175.36534446`|
+|GiantPartials|`5416.21621621`|
 
 ## compileAndRender
 |Name|Time (in μs)|
 |----|-----------:|
-|NoVars|`13.60081604`|
-|SmallVars|`44.29580740`|
-|LargeVars|`867.67895878`|
-|GiantVars|`25518.98734177`|
+|NoVars|`14.65437652`|
+|SmallVars|`54.19466724`|
+|LargeVars|`1113.58574610`|
+|GiantVars|`33932.20338983`|
 
 ## compileAndRenderWithPartialProvider
 |Name|Time (in μs)|
 |----|-----------:|
-|NoPartials|`13.12430687`|
-|SmallPartials|`66.31739505`|
-|LargePartials|`978.47358121`|
-|GiantPartials|`24864.19753086`|
+|NoPartials|`13.72777815`|
+|SmallPartials|`81.75277959`|
+|LargePartials|`1192.60584376`|
+|GiantPartials|`26168.83116883`|
 
 ## compileAndRenderWithPartialsMap
 |Name|Time (in μs)|
 |----|-----------:|
-|NoPartials|`13.92127518`|
-|SmallPartials|`67.93247511`|
-|LargePartials|`1035.19668737`|
-|GiantPartials|`26920.00000000`|
+|NoPartials|`14.84946356`|
+|SmallPartials|`75.70022710`|
+|LargePartials|`1117.31843575`|
+|GiantPartials|`26012.98701298`|
 
 ## render
 |Name|Time (in μs)|
 |----|-----------:|
-|NoVars|`10.55381124`|
-|SmallVars|`19.65389491`|
-|LargeVars|`481.11618955`|
-|GiantVars|`20632.65306122`|
+|NoVars|`10.67777154`|
+|SmallVars|`20.17593414`|
+|LargeVars|`507.22799898`|
+|GiantVars|`21537.63440860`|
 
 ## renderWithPartialProvider
 |Name|Time (in μs)|
 |----|-----------:|
-|NoPartials|`9.43841434`|
-|SmallPartials|`21.12266990`|
-|LargePartials|`470.69898799`|
-|GiantPartials|`17919.64285714`|
+|NoPartials|`9.08017797`|
+|SmallPartials|`21.63659180`|
+|LargePartials|`496.03174603`|
+|GiantPartials|`18081.08108108`|
 
 ## renderWithPartialsMap
 |Name|Time (in μs)|
 |----|-----------:|
-|NoPartials|`10.12730016`|
-|SmallPartials|`25.65911860`|
-|LargePartials|`537.34551316`|
-|GiantPartials|`20711.34020618`|
+|NoPartials|`10.55999662`|
+|SmallPartials|`26.55196219`|
+|LargePartials|`567.53688989`|
+|GiantPartials|`18366.97247706`|
