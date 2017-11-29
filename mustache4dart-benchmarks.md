@@ -5,15 +5,15 @@ mustache4dart version 2.1.0
 ## render
 |Name|Time (in μs)|
 |----|-----------:|
-|NoVars|`68.88001102`|
-|SmallVars|`118.37121212`|
-|LargeVars|`6954.86111111`|
-|GiantVars|`75740.74074074`|
+|NoVars|`78.30546963`|
+|SmallVars|`152.56693874`|
+|LargeVars|`7782.10116731`|
+|GiantVars|`94272.72727272`|
 
 ## renderWithPartialProvider
 |Name|Time (in μs)|
 |----|-----------:|
-|NoPartials|`70.87925718`|
-|SmallPartials|`131.44058885`|
-|LargePartials|`7124.55516014`|
-|GiantPartials|`78423.07692307`|
+|NoPartials|`75.87541257`|
+|SmallPartials|`144.05070584`|
+|LargePartials|`7944.44444444`|
+|GiantPartials|`83791.66666666`|
